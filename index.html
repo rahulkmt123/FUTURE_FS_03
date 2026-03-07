@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Butter Masala Restaurant</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Scroll Progress Bar -->
+<div id="progress-bar"></div>
+
+<!-- NAVBAR -->
+<header>
+
+<div class="logo">Butter Masala</div>
+
+<nav id="nav-menu">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#testimonials">Testimonials</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="nav-actions">
+
+<button id="darkToggle">
+<i class="fa fa-moon"></i>
+</button>
+</div>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section id="home" class="hero">
+
+<div class="hero-content">
+
+<h1 class="hero-title">
+Taste The Royal Experience
+</h1>
+
+<p>
+Premium dining experience with authentic flavors.
+</p>
+
+<div class="explore-container">
+    <button class="explore-btn" onclick="toggleDropdown()">Explore ▼</button>
+
+    <div class="explore-dropdown" id="exploreMenu">
+        <a href="#menu">Our Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+    </div>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="about" class="about section">
+
+<h2 class="section-title">About Butter Masala</h2>
+
+<div class="about-container">
+
+<div class="about-image">
+<img src="https://imgs.search.brave.com/lr4LMiPY5oSQNTIi3wtnlHHA6_KZfplMTVqLptPM7PU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS1jZG4udHJpcGFk/dmlzb3IuY29tL21l/ZGlhL3Bob3RvLW8v/MmIvM2QvMDkvNDEv/aW50ZXJpb3IuanBn" alt="Restaurant">
+</div>
+
+<div class="about-text">
+
+<h3>Authentic Taste & Premium Experience</h3>
+
+<p>
+At Butter Masala, we believe dining should be more than just food — it should be an experience.
+Our chefs combine traditional recipes with modern culinary techniques to create dishes
+that delight every guest.
+</p>
+
+<p>
+With a warm atmosphere, friendly service, and high-quality ingredients,
+Royal Spice has become a favorite destination for families and food lovers.
+</p>
+
+<div class="counters">
+
+<div class="counter-box">
+<h3 class="counter" data-target="1200">0</h3>
+<p>Happy Customers</p>
+</div>
+
+<div class="counter-box">
+<h3 class="counter" data-target="25">0</h3>
+<p>Expert Chefs</p>
+</div>
+
+<div class="counter-box">
+<h3 class="counter" data-target="15">0</h3>
+<p>Years Experience</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MENU -->
+
+<section id="menu" class="section">
+
+<h2 class="section-title">Our Special Menu</h2>
+
+<div class="menu-container">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+
+<h3>Grilled Steak</h3>
+
+<p>Delicious grilled steak with spices</p>
+
+</div>
+<div class="card">
+
+<img src="https://imgs.search.brave.com/JTBl2zXA9NA_-PQONHtd-zUp5l3hq553XbPLd4LPLEc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/aW5kaWFuaGVhbHRo/eXJlY2lwZXMuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDIy/LzA0L2NoaWNrZW4t/NjUtcmVjaXBlLXJl/c3RhdXJhbnQtc3R5/bGUud2VicA">
+
+<h3>Grilled Steak</h3>
+
+<p>Delicious chicken pakodi steak with spices</p>
+
+</div>
+<div class="card">
+
+<img src="https://imgs.search.brave.com/GTbDWWlVDbrMGCs1abtIH-Tp_v-icl5A8TOZUx1FklQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTE5/MjgyODAzNC9waG90/by9yb2FzdGVkLXdo/b2xlLWZyZW5jaC1j/aGlja2VuLmpwZz9z/PTYxMng2MTImdz0w/Jms9MjAmYz1waVRs/LWE2Uno5Ql9oVk1N/N1R3WDZ0cDFta2FB/TGNOeW1NYzRvT0Zp/RjlVPQ">
+
+<h3>Roasted whole french chicken</h3>
+
+<p>Delicious grilled steak with spices</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://imgs.search.brave.com/4lxCwrr0txIwD3-84KQ12yHKIBTv8uuISoQ5cPWcdio/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Zm9vZGFuZHdpbmUu/Y29tL3RobWIvd2Zk/UXQtT0JmYjdscnpv/V1AyTW9JUExVM3A0/PS8xNTAweDAvZmls/dGVyczpub191cHNj/YWxlKCk6bWF4X2J5/dGVzKDE1MDAwMCk6/c3RyaXBfaWNjKCkv/YWlyLWZyeWVyLWZy/aWVkLWNoaWNrZW4t/RlQtUkVDSVBFMDky/MS0xZjAyMWZhZGVm/NTk0YWVlODIxNjU0/YjNiZjllOTkyZi5q/cGc">
+
+<h3>Chicken fried</h3>
+
+<p>chicken 65 recipe</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://imgs.search.brave.com/JSYycZGj7cgn7zI9TCjNA1m6ch45v1aNMOpLtPLxwiM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvNjY2/Njk5MzAwL3Bob3Rv/L3JvYXN0LWNoaWNr/ZW4tbGVncy1vbi13/aGl0ZS1wbGF0ZS1v/dmVyLWxpZ2h0LWdy/YXktcGxhc3Rlci10/ZXh0dXJlLXRhYmxl/LmpwZz9zPTYxMng2/MTImdz0wJms9MjAm/Yz11WGgwTFFPVl80/VGtjVGg5STR2akdX/S280VVF3ektHV1Ji/cGhmUk51Vnp3PQ">
+
+<h3>Healthy Salad</h3>
+
+<p>Fresh and organic chicken</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section id="gallery" class="section">
+
+<h2 class="section-title">Gallery</h2>
+
+<div class="gallery-grid">
+
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" class="gallery-img">
+<img src="https://imgs.search.brave.com/wjfXU_zLkX4H2rKR2sGbSQ5QFKGUsEFunrNWp6BXxVc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvOTE0/ODg2MjcwL3Bob3Rv/L2Nsb3NlLXVwLW9m/LWZyZXNoLWZsYW1l/LWdyaWxsZWQtYnVy/Z2Vycy1kaXNwbGF5/ZWQtaW4tYS1yb3ct/YXQtZm9vZC1tYXJr/ZXQuanBnP3M9NjEy/eDYxMiZ3PTAmaz0y/MCZjPTFWUm1rcUNn/RnI2V244S0hHM0tQ/VFFZdTFrWnkxU3ZG/RllVYWttcmtWbEk9" class="gallery-img">
+<img src="https://imgs.search.brave.com/Zm13M_uHXwTmZr0EVhxiHQRdNhknusVYf7Wi-MC8I6Q/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNjYv/Mjk5LzEzMy9zbWFs/bC9vdmVyaGVhZC1z/aG90LW9mLWN1cnJ5/LW9uLXRhYmxlLXdp/dGgtcmljZS1hbmQt/c3BpY2VzLXRvLXBy/b21vdGUtcmVzdGF1/cmFudHMtZm9vZC1i/bG9ncy1hbmQtcmVj/aXBlcy1mcmVlLXBo/b3RvLmpwZw" class="gallery-img">
+<img src="https://imgs.search.brave.com/HfKVgvFTxEfKRHm_d9QM1H-glJjjkQo8w3cNhTvZdN8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMzkv/NjU1LzE3NC9zbWFs/bC9haS1nZW5lcmF0/ZWQtYS1wbGF0ZS1v/Zi1jcmlzcHktZ29s/ZGVuLWZyZW5jaC1m/cmllcy1hdC1hLWZh/c3QtZm9vZC1yZXN0/YXVyYW50LWdlbmVy/YXRlZC1ieS1haS1m/cmVlLXBob3RvLmpw/Zw" class="gallery-img">
+
+</div>
+
+</section>
+
+
+<section id="testimonials" class="section testimonials-section">
+
+<h2 class="section-title">What Our Customers Say</h2>
+
+<div class="testimonial-wrapper">
+
+<div class="testimonial-card active">
+
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+
+<h3>Rahul Sharma</h3>
+
+<div class="stars">
+<i class="fa fa-star"></i>
+<i class="fa fa-star"></i>
+<i class="fa fa-star"></i>
+<i class="fa fa-star"></i>
+<i class="fa fa-star"></i>
+</div>
+
+<p>
+"The food was absolutely amazing! The ambiance and service were top class.
+Highly recommended restaurant!"
+</p>
+
+</div>
+
+
+<div class="testimonial-card">
+
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+
+<h3>Priya Patel</h3>
+
+<div class="stars">
+<i class="fa fa-star"></i>
+<i class="fa fa-star"></i>
+<i class="fa fa-star"></i>
+<i class="fa fa-star"></i>
+<i class="fa fa-star-half-alt"></i>
+</div>
+
+<p>
+"A beautiful place for dinner with family. The chicken and biryani were delicious."
+</p>
+
+</div>
+
+
+<div class="testimonial-card">
+
+<img src="https://randomuser.me/api/portraits/men/65.jpg">
+
+<h3>Arjun Verma</h3>
+
+<div class="stars">
+<i class="fa fa-star"></i>
+<i class="fa fa-star"></i>
+<i class="fa fa-star"></i>
+<i class="fa fa-star"></i>
+<i class="fa fa-star"></i>
+</div>
+
+<p>
+"One of the best restaurants I have visited. Friendly staff and amazing taste!"
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="reservation" class="section reservation-section">
+
+<h2 class="section-title">Reserve a Table</h2>
+
+<div class="reservation-container">
+
+<form id="bookingForm" class="reservation-form">
+
+<div class="input-group">
+<input type="text" id="name" required>
+<label>Name</label>
+</div>
+
+<div class="input-group">
+<input type="email" id="email" required>
+<label>Email</label>
+</div>
+
+<div class="input-group">
+<input type="tel" id="phone" required>
+<label>Phone</label>
+</div>
+
+<div class="input-group">
+<input type="date" id="date" required>
+<label>Date</label>
+</div>
+
+<div class="input-group">
+<input type="time" id="time" required>
+<label>Time</label>
+</div>
+
+<div class="input-group">
+<select id="guests" required>
+<option value="">Guests</option>
+<option>1 Person</option>
+<option>2 People</option>
+<option>3 People</option>
+<option>4 People</option>
+<option>5+ People</option>
+</select>
+</div>
+
+<button type="submit" class="reserve-btn">
+Book Table
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="section">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact-container">
+
+<div>
+
+<p>📍 BUTTER MASALA RESTAURANT, PANCHMANI, Kd Rd, Khalari, Jharkhand 829205</p>
+<p>📞 +91 8252616709</p>
+<p>✉ rahulkmt321@gmail.com</p>
+
+</div>
+
+<div class="map-box">
+
+<div class="map-box">
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3340.5824686079013!2d85.00705327493293!3d23.652547478737205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4cbeeabc07d79%3A0xbb66002e976b8f32!2sBUTTER%20MASALA%20RESTAURANT!5e1!3m2!1sen!2sus!4v1772819042162!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<a href="https://www.google.com/maps?q=butter masala restaurant panchmani"
+target="_blank" class="map-btn">
+Get Directions
+</a>
+
+</div>
+<a class="map-btn"
+href="https://www.google.com/maps"
+target="_blank">
+Get Directions
+</a>
+
+</div>
+
+</div>
+
+</section>
+<footer>
+
+<p>© 2026 BUTTER MASALA RESTAURANT</p>
+
+<div class="socials">
+<a href="https://www.instagram.com/rahul.kamattt/" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+<a href="https://www.facebook.com/rahul.kamat.243510" target="_blank">
+<i class="fab fa-facebook"></i>
+</a>
+<a href="https://x.com/RahulKa77756130" target="_blank">
+<i class="fab fa-twitter"></i>
+</a>
+</div>
+
+<p class="made-by">
+Made with <span class="heart">♥</span> by <strong>Rahul Kamat</strong>
+</p>
+
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
